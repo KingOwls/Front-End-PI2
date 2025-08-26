@@ -1,0 +1,219 @@
+/* ==============================
+   Paleta de Colores (Financieros)
+   ============================== */
+:root {
+  --azul-oscuro: #004080; /* Principal */
+  --azul-hover: #0066cc;
+  --verde: #0f9d58; /* Positivos */
+  --rojo: #aa0000; /* Negativos */
+  --amarillo: #f4b400; /* Advertencia */
+  --blanco: #ffffff;
+  --gris-claro: #f5f5f5;
+  --gris-muy-claro: #fafafa;
+  --gris-medio: #666666;
+  --negro: #000000;
+}
+
+.dark {
+  --azul-oscuro: #2563eb;
+  --azul-hover: #3b82f6;
+  --verde: #22c55e;
+  --rojo: #ef4444;
+  --amarillo: #facc15;
+  --blanco: #1f2937;
+  --gris-claro: #374151;
+  --gris-muy-claro: #4b5563;
+  --gris-medio: #9ca3af;
+  --negro: #f9fafb;
+}
+
+/* ==============================
+     Reset / Base
+     ============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--blanco);
+  color: var(--negro);
+  height: 100%;
+  width: 100%;
+  transition: background 0.3s, color 0.3s;
+}
+button {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+input {
+  font-family: inherit;
+}
+
+/* ==============================
+     Jerarquía Tipográfica
+     ============================== */
+h1 {
+  font-size: 32px;
+  font-weight: 600; /* Semibold */
+}
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+h3 {
+  font-size: 18px;
+  font-weight: 400; /* Regular */
+}
+p {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--negro);
+}
+a,
+button {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ==============================
+     Utilidades
+     ============================== */
+.text-muted {
+  color: var(--gris-medio);
+}
+.border-color {
+  border-color: var(--gris-claro);
+}
+.surface-2 {
+  background: var(--gris-claro);
+}
+
+/* ==============================
+     Banner Superior (Sticky)
+     ============================== */
+header {
+  position: sticky;
+  top: 0;
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  font-weight: 600;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+header a {
+  color: var(--blanco);
+  margin-left: 16px;
+  transition: color 0.3s;
+}
+header a:hover {
+  color: var(--azul-hover);
+}
+
+/* ==============================
+     Botones
+     ============================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  transition: all 0.25s ease;
+  text-transform: uppercase;
+}
+
+/* Botón principal */
+.btn-primary {
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+}
+.btn-primary:hover {
+  background: var(--azul-hover);
+}
+
+/* Botón éxito */
+.btn-success {
+  background: var(--verde);
+  color: var(--blanco);
+}
+.btn-success:hover {
+  background: #0c7a42;
+}
+
+/* Botón peligro */
+.btn-danger {
+  background: var(--rojo);
+  color: var(--blanco);
+}
+.btn-danger:hover {
+  background: #880000;
+}
+
+/* ==============================
+     Tablas de Datos
+     ============================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+table thead {
+  background-color: var(--gris-claro);
+  font-weight: 600;
+  color: var(--negro);
+}
+table th,
+table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--gris-claro);
+}
+table tr:nth-child(even) {
+  background-color: var(--gris-muy-claro);
+}
+.positivo {
+  color: var(--verde);
+  font-weight: 600;
+}
+.negativo {
+  color: var(--rojo);
+  font-weight: 600;
+}
+
+/* ==============================
+     Footer
+     ============================== */
+footer {
+  background: var(--gris-claro);
+  color: var(--gris-medio);
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* ==============================
+     Responsividad
+     ============================== */
+@media (max-width: 768px) {
+  header nav {
+    display: none;
+  }
+  .sidebar {
+    display: none;
+  }
+  .mobile-drawer {
+    display: block;
+  }
+}
